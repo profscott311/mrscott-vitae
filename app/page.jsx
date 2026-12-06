@@ -1,12 +1,15 @@
 export default function ProfessionalPortfolioLandingPage() {
   const highlights = [
-    "College Reading & Writing Instruction",
-    "Developmental Literacy & College Readiness",
-    "Writing Process • Feedback • Revision • Student Persistence",
-    "Curriculum Design, Faculty Collaboration, and Literacy Leadership",
+    "Learning & Development",
+    "Data Analysis & Performance Improvement",
+    "Coaching, Mentoring & Onboarding",
+    "Instructional Design & Technology Adoption",
   ];
 
   const whatIDo = [
+    { title: "Data-informed improvement", text: "Organize assessment and usage data, develop clear tables and charts, identify barriers, and turn findings into practical action plans." },
+    { title: "Onboarding & professional development", text: "Support new team members through structured check-ins, targeted training, milestone tracking, and actionable feedback." },
+    { title: "Technology adoption & user support", text: "Help users build confidence with new systems through demonstrations, practical resources, and ongoing support. Experience includes Performance Matters, Canvas, i-Ready, Lexia, and Read 180." },
     {
       title: "College Reading & Writing Instruction",
       text: "Teach developing college readers and writers through active reading, academic writing, feedback, revision, and reflection.",
@@ -71,6 +74,20 @@ export default function ProfessionalPortfolioLandingPage() {
 
   const experience = [
     {
+      role: "Instructional Designer (accepted appointment)",
+      org: "Blue Ridge Community College",
+      location: "Flat Rock, NC",
+      dates: "December 2026 · Start pending",
+      bullets: ["Accepted a part-time appointment supporting the college's Teaching & Learning team."],
+    },
+    {
+      role: "Adjunct English Instructor",
+      org: "Asheville-Buncombe Technical Community College",
+      location: "Asheville, NC",
+      dates: "Spring 2027 teaching assignments",
+      bullets: ["Preparing online and face-to-face college composition and linked developmental support instruction."],
+    },
+    {
       role: "Developmental Reading and Writing Instructor",
       org: "Valencia College",
       location: "Orlando, FL",
@@ -102,7 +119,10 @@ export default function ProfessionalPortfolioLandingPage() {
       bullets: [
         "Supported student growth through standards-aligned literacy instruction, responsive academic support, and student-centered classroom systems.",
         "Led instructional coaching cycles including co-planning, modeling, observation, feedback, and teacher reflection.",
-        "Facilitated PLCs focused on curriculum alignment, assessment refinement, and instructional improvement.",
+        "Facilitated recurring PLC data reviews, combining formative, interim, state assessment and platform data into clear reports and practical action plans.",
+        "Mentored up to 12 new teachers in one year, tracking certification checkpoints and communicating progress to school, district and state-level contacts.",
+        "Trained educators to create and modify assessments in Performance Matters and supported adoption of educational technology.",
+        "Supported Westridge Middle School's improvement from a D to a B (2020–2024); helped 200 of 206 seniors graduate as graduation coach at Oak Ridge High School.",
         "Contributed to schoolwide literacy improvement through leadership teams, curriculum work, digital content creation, mentoring, and multilingual learner support.",
       ],
     },
@@ -160,10 +180,17 @@ export default function ProfessionalPortfolioLandingPage() {
   ];
 
   const impactStats = [
-    { stat: "18", label: "Years in Education" },
-    { stat: "300+", label: "College Students Taught" },
-    { stat: "90%+", label: "Would Recommend the Course" },
-    { stat: "K–12 +", label: "Higher Education Experience" },
+    { stat: "17+", label: "Years in K–12 and higher education" },
+    { stat: "D to B", label: "Westridge school accountability grade, 2020–2024 (team effort)" },
+    { stat: "200/206", label: "Seniors graduated with graduation-coaching support at Oak Ridge" },
+    { stat: "12", label: "New teachers mentored in one year" },
+  ];
+
+  const workSamples = [
+    { title: "Technology adoption: listen before prescribing", context: "Instructional coaching · Sixth-grade mathematics", text: "A usage report identified a class with low i-Ready adoption. Listening to the teacher revealed that he needed help assigning targeted lessons. I modeled the process and supported implementation. The reported class usage measure rose from 0% to 87%. The class recorded a 65% math passing rate in 2023.", transfer: "Needs assessment, product training, user enablement and progress monitoring." },
+    { title: "From Data to Action", context: "Professional development design · 75-minute workshop plan", text: "Designed a practical workshop using a classroom case study and a five-decision planner. Participants analyze multiple evidence sources, choose differentiated pathways, maintain a common performance target, and identify the next evidence to review.", transfer: "Facilitation, performance analysis, practical job aids and continuous improvement." },
+    { title: "Questions that build ownership", context: "Instructional coaching · Social studies", text: "Designed an observation instrument to distinguish open and closed questions and capture student responses. Reflective questioning helped the teacher identify a new issue: which students received which types of questions.", transfer: "Consultative coaching, evidence collection, equitable participation and collaborative problem-solving." },
+    { title: "Designing a complete learning experience", context: "Blue Ridge Community College · ENG 111 interview demonstration", text: "Designed an asynchronous Canvas module with measurable learning outcomes, a captioned mini-lesson, practice, discussion, assessment, peer feedback and revision. The demonstration supported my successful instructional designer candidacy.", transfer: "Backward design, accessible digital learning, assessment and feedback." },
   ];
 
   const certifications = [
@@ -179,8 +206,8 @@ export default function ProfessionalPortfolioLandingPage() {
 
   const quickLinks = [
     { label: "What I Do", href: "#what-i-do" },
-    { label: "Philosophy", href: "#philosophy" },
-    { label: "Impact", href: "#impact" },
+    { label: "Work Samples", href: "#work-samples" },
+    { label: "Impact", href: "#results" },
     { label: "Endorsements", href: "#endorsements" },
     { label: "Experience", href: "#experience" },
     { label: "Education", href: "#education" },
@@ -229,15 +256,15 @@ export default function ProfessionalPortfolioLandingPage() {
           <div className="grid gap-10 lg:grid-cols-[1.2fr_.8fr] lg:items-center">
             <div>
               <p className="mb-4 inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-1 text-sm tracking-wide text-sky-100 backdrop-blur">
-                Literacy Educator | College Instructor | Instructional Leader
+                Educator | Instructional Designer | Learning & Development
               </p>
 
               <h1 className="max-w-4xl text-4xl font-semibold leading-tight md:text-6xl">
-                Stephen Scott, M.Ed.
+                Stephen Scott
               </h1>
 
               <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-100 md:text-xl">
-                College instructor, literacy educator, and instructional leader with 18 years of experience helping students become stronger readers, writers, and thinkers. My work focuses on developmental literacy, college readiness, writing instruction, feedback, revision, curriculum design, and student success across both higher education and K–12 settings.
+                I help people learn, teams improve, and organizations solve problems. With more than 17 years across K–12 and higher education, I bring practical experience in instructional coaching, learning design, data analysis, onboarding, and technology adoption. My foundation is education; my skills apply wherever people need clear expectations, meaningful feedback, and support to succeed.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-3 text-sm text-slate-100">
@@ -286,8 +313,8 @@ export default function ProfessionalPortfolioLandingPage() {
               <div className="rounded-3xl border border-white/15 bg-white/10 p-6 shadow-2xl backdrop-blur">
                 <h2 className="text-lg font-medium">Quick Snapshot</h2>
                 <div className="mt-4 space-y-3 text-sm text-slate-100">
-                  <p><span className="font-semibold text-white">Experience:</span> 18 Years in Education</p>
-                  <p><span className="font-semibold text-white">Specialization:</span> Academic Literacy, Reading & Writing Instruction</p>
+                  <p><span className="font-semibold text-white">Experience:</span> 17+ Years in Education</p>
+                  <p><span className="font-semibold text-white">Specialization:</span> Learning design, coaching and data-informed improvement</p>
                   <p><span className="font-semibold text-white">Preparation:</span> M.Ed. in Learning, Teaching and Curriculum – English Education</p>
                 </div>
               </div>
@@ -301,8 +328,7 @@ export default function ProfessionalPortfolioLandingPage() {
           <div className="rounded-3xl bg-white p-8 shadow-sm ring-1 ring-slate-200">
             <h2 className="text-center text-2xl font-semibold">What I Do</h2>
             <p className="mx-auto mt-3 max-w-xl text-center text-sm leading-7 text-slate-600">
-              I design literacy learning that is structured, practical, and human. My goal is to help students read with purpose,
-              write with clarity, revise with confidence, and take ownership of their growth.
+              I identify needs, design practical learning experiences, support implementation, and use evidence to refine the next step. In education or another industry, the aim is the same: help people succeed.
             </p>
 
             <div className="mt-6 grid gap-4">
@@ -339,6 +365,47 @@ export default function ProfessionalPortfolioLandingPage() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="results" className="bg-white py-16">
+        <div className="mx-auto max-w-6xl px-6 lg:px-10">
+          <div className="mb-10 text-center">
+            <p className="text-sm font-medium uppercase tracking-[0.2em] text-purple-700">Impact at a Glance</p>
+            <h2 className="mt-2 text-3xl font-semibold">People Development and Measurable Results</h2>
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {impactStats.map((item) => (
+              <div key={item.label} className="rounded-3xl bg-slate-50 p-7 text-center shadow-sm ring-1 ring-slate-200">
+                <p className="text-4xl font-semibold text-slate-900">{item.stat}</p>
+                <p className="mt-2 text-sm font-medium text-slate-600">{item.label}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="work-samples" className="bg-white py-16">
+        <div className="mx-auto max-w-6xl px-6 lg:px-10">
+          <div className="mb-10 text-center">
+            <p className="text-sm font-medium uppercase tracking-[0.2em] text-emerald-700">Selected Work Samples</p>
+            <h2 className="mt-2 text-3xl font-semibold">Evidence of Practice</h2>
+            <p className="mx-auto mt-4 max-w-3xl text-base leading-8 text-slate-700">Four examples of how I identify needs, develop people, design solutions and monitor progress. Each connects educational practice to broader learning and development needs.</p>
+          </div>
+          <div className="grid gap-6 lg:grid-cols-2">
+            {workSamples.map((sample) => (
+              <article key={sample.title} className="rounded-3xl bg-slate-50 p-7 shadow-sm ring-1 ring-slate-200">
+                <p className="text-sm font-semibold text-emerald-700">{sample.context}</p>
+                <h3 className="mt-3 text-xl font-semibold">{sample.title}</h3>
+                <p className="mt-4 text-base leading-7 text-slate-700">{sample.text}</p>
+                <div className="mt-5 border-t border-slate-200 pt-4">
+                  <p className="text-sm font-semibold text-slate-900">Transferable capabilities</p>
+                  <p className="mt-1 text-sm leading-6 text-slate-700">{sample.transfer}</p>
+                </div>
+              </article>
+            ))}
           </div>
         </div>
       </section>
@@ -477,24 +544,6 @@ export default function ProfessionalPortfolioLandingPage() {
         </div>
       </section>
 
-      <section className="bg-white py-16">
-        <div className="mx-auto max-w-6xl px-6 lg:px-10">
-          <div className="mb-10 text-center">
-            <p className="text-sm font-medium uppercase tracking-[0.2em] text-purple-700">Impact at a Glance</p>
-            <h2 className="mt-2 text-3xl font-semibold">Teaching, Growth, and Student Success</h2>
-          </div>
-
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {impactStats.map((item) => (
-              <div key={item.label} className="rounded-3xl bg-slate-50 p-7 text-center shadow-sm ring-1 ring-slate-200">
-                <p className="text-4xl font-semibold text-slate-900">{item.stat}</p>
-                <p className="mt-2 text-sm font-medium text-slate-600">{item.label}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section id="experience" className="bg-slate-50 py-16">
         <div className="mx-auto max-w-6xl px-6 lg:px-10">
           <div className="mb-10 text-center">
@@ -566,10 +615,9 @@ export default function ProfessionalPortfolioLandingPage() {
           <div className="grid gap-6 lg:grid-cols-[1.2fr_.8fr] lg:items-center">
             <div>
               <p className="text-sm font-medium uppercase tracking-[0.2em] text-sky-300">Professional Materials</p>
-              <h2 className="mt-2 text-3xl font-semibold">Teacher preparation, instructional coaching, college writing, and literacy leadership</h2>
+              <h2 className="mt-2 text-3xl font-semibold">Developing people, improving performance, and designing learning</h2>
               <p className="mt-4 max-w-3xl text-base leading-8 text-slate-300">
-                This portfolio shares my work in teacher mentoring, coaching cycles, college reading and writing,
-                curriculum design, and collaborative instructional improvement.
+                Explore my experience in learning design, data-informed improvement, coaching, professional development and technology adoption. I welcome opportunities in higher education and beyond.
               </p>
             </div>
 
