@@ -119,7 +119,7 @@ export default function ProfessionalPortfolioLandingPage() {
       dates: "Aug 2015 – May 2025",
       bullets: [
         "Supported student growth through standards-aligned literacy instruction, responsive academic support, and student-centered classroom systems.",
-        "Achieved 78% ELA state assessment proficiency in 2017–2018 and 80% seventh-grade ELA proficiency at Pershing School.",
+        "Achieved 78% ELA state assessment proficiency at Timber Springs Middle School in 2017–2018 and 80% seventh-grade ELA proficiency at Pershing School.",
         "Led instructional coaching cycles including co-planning, modeling, observation, feedback, and teacher reflection.",
         "Facilitated recurring PLC data reviews, combining formative, interim, state assessment and platform data into clear reports and practical action plans.",
         "Mentored up to 12 new teachers in one year, tracking certification checkpoints and communicating progress to school, district and state-level contacts.",
@@ -189,7 +189,7 @@ export default function ProfessionalPortfolioLandingPage() {
   ];
 
   const classroomResults = [
-    { stat: "78%", label: "ELA state assessment proficiency, 2017–2018" },
+    { stat: "78%", label: "ELA state assessment proficiency at Timber Springs Middle School, 2017–2018" },
     { stat: "80%", label: "Seventh-grade ELA proficiency at Pershing School" },
     { stat: "0% to 50%", label: "Sixth-grade ELA proficiency at Pinecrest Four Corners", note: "50-percentage-point increase" },
   ];
