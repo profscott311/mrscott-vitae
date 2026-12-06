@@ -109,6 +109,7 @@ export default function ProfessionalPortfolioLandingPage() {
         "Used student work, assessment evidence, and classroom observation to adjust instruction and provide targeted support.",
         "Differentiated through small-group teaching, modeling, guided practice, and scaffolded academic routines.",
         "Collaborated with ELA teachers to align reading support with grade-level standards and student needs.",
+        "Sixth-grade ELA proficiency increased from 0% to 50%." ,
       ],
     },
     {
@@ -118,6 +119,7 @@ export default function ProfessionalPortfolioLandingPage() {
       dates: "Aug 2015 – May 2025",
       bullets: [
         "Supported student growth through standards-aligned literacy instruction, responsive academic support, and student-centered classroom systems.",
+        "Achieved 78% ELA state assessment proficiency in 2017–2018 and 80% seventh-grade ELA proficiency at Pershing School.",
         "Led instructional coaching cycles including co-planning, modeling, observation, feedback, and teacher reflection.",
         "Facilitated recurring PLC data reviews, combining formative, interim, state assessment and platform data into clear reports and practical action plans.",
         "Mentored up to 12 new teachers in one year, tracking certification checkpoints and communicating progress to school, district and state-level contacts.",
@@ -184,6 +186,12 @@ export default function ProfessionalPortfolioLandingPage() {
     { stat: "D to B", label: "Westridge school accountability grade, 2020–2024 (team effort)" },
     { stat: "200/206", label: "Seniors graduated with graduation-coaching support at Oak Ridge" },
     { stat: "12", label: "New teachers mentored in one year" },
+  ];
+
+  const classroomResults = [
+    { stat: "78%", label: "ELA state assessment proficiency, 2017–2018" },
+    { stat: "80%", label: "Seventh-grade ELA proficiency at Pershing School" },
+    { stat: "0% to 50%", label: "Sixth-grade ELA proficiency at Pinecrest Four Corners", note: "50-percentage-point increase" },
   ];
 
   const workSamples = [
@@ -385,6 +393,18 @@ export default function ProfessionalPortfolioLandingPage() {
             ))}
           </div>
         </div>
+          <div className="mx-auto mt-10 max-w-6xl px-6 lg:px-10">
+            <h3 className="text-center text-xl font-semibold text-slate-900">Classroom Achievement</h3>
+            <div className="mt-5 grid gap-6 md:grid-cols-3">
+              {classroomResults.map((item) => (
+                <article key={item.label} className="rounded-3xl bg-emerald-50 p-7 text-center ring-1 ring-emerald-100">
+                  <p className="text-4xl font-semibold text-emerald-900">{item.stat}</p>
+                  <p className="mt-3 text-sm font-medium leading-6 text-slate-700">{item.label}</p>
+                  {item.note && <p className="mt-2 text-sm font-semibold text-emerald-800">{item.note}</p>}
+                </article>
+              ))}
+            </div>
+          </div>
       </section>
 
       <section id="work-samples" className="bg-white py-16">
