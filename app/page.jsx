@@ -195,6 +195,7 @@ export default function ProfessionalPortfolioLandingPage() {
   ];
 
   const workSamples = [
+    { title: "Instructional coaching in practice", context: "Recorded coaching training conversation · circa March 2020", text: "During my instructional coaching training, I recorded a practice conversation with a fellow educator. My coaching approach distinguishes factual clarification from probing questions that invite reflection, consider evidence and support educator ownership of next steps.", transfer: "Active listening, reflective questioning, non-directive facilitation and professional growth.", credit: "Questioning framework: Pocket Guide to Probing Questions, Gene Thompson-Grove (adapted from Thompson-Grove and Edorah Frazer), Center for Leadership and Educational Equity." },
     { title: "Technology adoption: listen before prescribing", context: "Instructional coaching · Sixth-grade mathematics", text: "A usage report identified a class with low i-Ready adoption. Listening to the teacher revealed that he needed help assigning targeted lessons. I modeled the process and supported implementation. The reported class usage measure rose from 0% to 87%. The class recorded a 65% math passing rate in 2023.", transfer: "Needs assessment, product training, user enablement and progress monitoring." },
     { title: "From Data to Action", context: "Professional development design · 75-minute workshop plan", text: "Designed a practical workshop using a classroom case study and a five-decision planner. Participants analyze multiple evidence sources, choose differentiated pathways, maintain a common performance target, and identify the next evidence to review.", transfer: "Facilitation, performance analysis, practical job aids and continuous improvement." },
     { title: "Questions that build ownership", context: "Instructional coaching · Social studies", text: "Designed an observation instrument to distinguish open and closed questions and capture student responses. Reflective questioning helped the teacher identify a new issue: which students received which types of questions.", transfer: "Consultative coaching, evidence collection, equitable participation and collaborative problem-solving." },
@@ -412,7 +413,7 @@ export default function ProfessionalPortfolioLandingPage() {
           <div className="mb-10 text-center">
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-emerald-700">Selected Work Samples</p>
             <h2 className="mt-2 text-3xl font-semibold">Evidence of Practice</h2>
-            <p className="mx-auto mt-4 max-w-3xl text-base leading-8 text-slate-700">Four examples of how I identify needs, develop people, design solutions and monitor progress. Each connects educational practice to broader learning and development needs.</p>
+            <p className="mx-auto mt-4 max-w-3xl text-base leading-8 text-slate-700">Examples of how I identify needs, develop people, design solutions and monitor progress. Each connects educational practice to broader learning and development needs.</p>
           </div>
           <div className="grid gap-6 lg:grid-cols-2">
             {workSamples.map((sample) => (
@@ -423,6 +424,7 @@ export default function ProfessionalPortfolioLandingPage() {
                 <div className="mt-5 border-t border-slate-200 pt-4">
                   <p className="text-sm font-semibold text-slate-900">Transferable capabilities</p>
                   <p className="mt-1 text-sm leading-6 text-slate-700">{sample.transfer}</p>
+                  {sample.credit && <p className="mt-4 text-xs leading-6 text-slate-600">{sample.credit}</p>}
                 </div>
               </article>
             ))}
