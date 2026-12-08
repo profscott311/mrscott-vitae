@@ -1,14 +1,14 @@
 export default function ProfessionalPortfolioLandingPage() {
   const highlights = [
-    "Learning & Development",
+    "Professional Learning & Development",
     "Data Analysis & Performance Improvement",
     "Coaching, Mentoring & Onboarding",
-    "Instructional Design & Technology Adoption",
+    "Curriculum Design & Technology Adoption",
   ];
 
   const whatIDo = [
     { title: "Data-informed improvement", text: "Organize assessment and usage data, develop clear tables and charts, identify barriers, and turn findings into practical action plans." },
-    { title: "Onboarding & professional development", text: "Support new team members through structured check-ins, targeted training, milestone tracking, and actionable feedback." },
+    { title: "Onboarding & professional development", text: "Identify learning needs, design practical workshops and support new team members through structured check-ins, milestone tracking and actionable feedback. Evaluate how learning transfers into practice." },
     { title: "Technology adoption & user support", text: "Help users build confidence with new systems through demonstrations, practical resources, and ongoing support. Experience includes Performance Matters, Canvas, i-Ready, Lexia, and Read 180." },
     {
       title: "College Reading & Writing Instruction",
@@ -19,12 +19,12 @@ export default function ProfessionalPortfolioLandingPage() {
       text: "Support students as they strengthen comprehension, academic vocabulary, written response, analysis, and confidence.",
     },
     {
-      title: "Curriculum & Course Design",
-      text: "Build learning progressions that connect reading, thinking, discussion, drafting, feedback, revision, and student reflection.",
+      title: "Curriculum design & content quality",
+      text: "Develop and review learning materials for accuracy, standards alignment, rigor, accessibility and usability. Use backward design to connect learning outcomes, assessment and differentiated practice.",
     },
     {
       title: "Instructional Coaching",
-      text: "Support educators through collaboration, modeling, feedback, professional learning, and reflective instructional planning.",
+      text: "Partner with educators through non-evaluative coaching, reflective questioning, modeling and evidence-based feedback. Help them identify their own next steps, implement changes and monitor progress.",
     },
     {
       title: "Leadership & Collaboration",
@@ -43,12 +43,12 @@ export default function ProfessionalPortfolioLandingPage() {
       ],
     },
     {
-      title: "Literacy Leadership",
-      tags: ["Curriculum Design", "Coaching", "Student Growth"],
+      title: "Curriculum Implementation & Educator Growth",
+      tags: ["Content Quality", "Professional Learning", "Performance Improvement"],
       bullets: [
-        "Design reading and writing instruction that is clear, accessible, and growth-oriented.",
-        "Collaborate with teachers and faculty to strengthen instructional systems.",
-        "Lead with a practical focus on student ownership, clarity, and sustainable improvement.",
+        "Review instructional materials for standards alignment, accessibility, rigor and classroom usability.",
+        "Help educators translate curriculum and technology into practical instruction through collaborative planning and modeling.",
+        "Use evidence and reflective questions to support educator ownership and evaluate implementation over time.",
       ],
     },
   ];
@@ -77,7 +77,7 @@ export default function ProfessionalPortfolioLandingPage() {
       role: "Instructional Designer (accepted appointment)",
       org: "Blue Ridge Community College",
       location: "Flat Rock, NC",
-      dates: "December 2026 · Start pending",
+      dates: "Begins December 14, 2026",
       bullets: ["Accepted a part-time appointment supporting the college's Teaching & Learning team."],
     },
     {
@@ -302,10 +302,10 @@ export default function ProfessionalPortfolioLandingPage() {
                   Contact Stephen
                 </a>
                 <a
-                  href="#what-i-do"
+                  href="#work-samples"
                   className="inline-flex items-center rounded-2xl border border-white/20 bg-transparent px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
                 >
-                  What I Do
+                  Explore Work Samples
                 </a>
               </div>
             </div>
@@ -339,7 +339,7 @@ export default function ProfessionalPortfolioLandingPage() {
           <div className="rounded-3xl bg-white p-8 shadow-sm ring-1 ring-slate-200">
             <h2 className="text-center text-2xl font-semibold">What I Do</h2>
             <p className="mx-auto mt-3 max-w-xl text-center text-sm leading-7 text-slate-600">
-              I identify needs, design practical learning experiences, support implementation, and use evidence to refine the next step. In education or another industry, the aim is the same: help people succeed.
+              My process is consistent across settings: identify needs, collect evidence, design a solution, support implementation and evaluate results. Education is my foundation; helping people grow is the purpose.
             </p>
 
             <div className="mt-6 grid gap-4">
