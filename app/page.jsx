@@ -307,6 +307,9 @@ export default function ProfessionalPortfolioLandingPage() {
                 >
                   Explore Work Samples
                 </a>
+                <a href="#reading-lesson" className="inline-flex items-center rounded-2xl border border-white/20 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10">
+                  View Reading Lesson
+                </a>
               </div>
             </div>
 
@@ -417,6 +420,37 @@ export default function ProfessionalPortfolioLandingPage() {
             <h2 className="mt-2 text-3xl font-semibold">Evidence of Practice</h2>
             <p className="mx-auto mt-4 max-w-3xl text-base leading-8 text-slate-700">Examples of how I identify needs, develop people, design solutions and monitor progress. Each connects educational practice to broader learning and development needs.</p>
           </div>
+          <article id="reading-lesson" aria-labelledby="reading-lesson-title" className="mb-8 scroll-mt-20 rounded-3xl bg-slate-50 p-7 shadow-sm ring-1 ring-slate-200 md:p-9">
+            <p className="text-sm font-semibold text-emerald-700">Pinecrest Four Corners · Grade 6 Intensive Reading</p>
+            <h3 id="reading-lesson-title" className="mt-2 text-2xl font-semibold"><em>Muffin</em>, Part II</h3>
+            <p className="mt-3 max-w-3xl leading-7 text-slate-700">Students use what characters do and say to make predictions, explain how their choices move the plot forward, and trace a theme through specific details.</p>
+
+            <h4 className="mt-6 font-semibold">Prompts from the student handout</h4>
+            <ol className="mt-2 list-decimal space-y-2 pl-5 leading-7 text-slate-700">
+              <li>What do you think is going to happen next — and why? <em>Because the character has already ___, I predict ___.</em></li>
+              <li>Was your prediction correct? Why or why not?</li>
+              <li>Explain how the theme is developed throughout the text.</li>
+            </ol>
+
+            <h4 className="mt-6 font-semibold">How student responses guide rotations</h4>
+            <p className="mt-2 leading-7 text-slate-700">This portfolio adaptation shows how I would use classroom responses alongside FAST benchmark patterns to choose a rotation.</p>
+            <dl className="mt-4 grid gap-4 md:grid-cols-3">
+              <div className="rounded-2xl bg-white p-4 ring-1 ring-slate-200">
+                <dt className="font-semibold">Teacher-led group</dt>
+                <dd className="mt-2 text-sm leading-6 text-slate-700">Students can retell the scene but miss how an action changes what happens. Model how Muffin’s intervention changes what Daisy does next, then have students explain another action and its consequence.</dd>
+              </div>
+              <div className="rounded-2xl bg-white p-4 ring-1 ring-slate-200">
+                <dt className="font-semibold">Partner task cards</dt>
+                <dd className="mt-2 text-sm leading-6 text-slate-700">Students can explain a consequence but give vague evidence. Partners locate a specific detail and use the frame “When ___, it shows ___ because ___” to connect it to their explanation.</dd>
+              </div>
+              <div className="rounded-2xl bg-white p-4 ring-1 ring-slate-200">
+                <dt className="font-semibold">Independent application</dt>
+                <dd className="mt-2 text-sm leading-6 text-slate-700">Students already connect an action and its consequence with relevant evidence. They use details from two moments to explain how a theme develops.</dd>
+              </div>
+            </dl>
+            <p className="mt-5 leading-7 text-slate-700"><strong>Exit ticket</strong> Choose one character’s action. Explain how it changes what happens next and support your answer with a detail from the text. I would use the responses to regroup students for the next lesson.</p>
+            <p className="mt-3 text-sm text-slate-600">Florida B.E.S.T. ELA.6.R.1.1, ELA.6.R.1.2, and ELA.K12.EE.1.1</p>
+          </article>
           <div className="grid gap-6 lg:grid-cols-2">
             {workSamples.map((sample) => (
               <article key={sample.title} className="rounded-3xl bg-slate-50 p-7 shadow-sm ring-1 ring-slate-200">
