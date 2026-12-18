@@ -74,18 +74,18 @@ export default function ProfessionalPortfolioLandingPage() {
 
   const experience = [
     {
-      role: "Instructional Designer (accepted appointment)",
+      role: "Instructional Designer (Part-Time)",
       org: "Blue Ridge Community College",
       location: "Flat Rock, NC",
-      dates: "Begins December 14, 2026",
-      bullets: ["Accepted a part-time appointment supporting the college's Teaching & Learning team."],
+      dates: "Dec 2026 – Present",
+      bullets: ["Support faculty with Canvas and online course design as part of the Teaching and Learning team.", "Review course navigation, activities, and assessments from the student’s perspective."],
     },
     {
       role: "Adjunct English Instructor",
       org: "Asheville-Buncombe Technical Community College",
       location: "Asheville, NC",
-      dates: "Spring 2027 teaching assignments",
-      bullets: ["Preparing online and face-to-face college composition and linked developmental support instruction."],
+      dates: "Oct 2026 – Present",
+      bullets: ["Taught ENG 111 alongside ENG 045 in fall 2026, using student drafts to target writing instruction.", "Preparing online and face-to-face English instruction for spring 2027."],
     },
     {
       role: "Developmental Reading and Writing Instructor",
@@ -182,7 +182,7 @@ export default function ProfessionalPortfolioLandingPage() {
   ];
 
   const impactStats = [
-    { stat: "17+", label: "Years in K–12 and higher education" },
+    { stat: "18th", label: "Year in K–12 and higher education" },
     { stat: "D to B", label: "Westridge school accountability grade, 2020–2024 (team effort)" },
     { stat: "200/206", label: "Seniors graduated with graduation-coaching support at Oak Ridge" },
     { stat: "12", label: "New teachers mentored in one year" },
@@ -199,7 +199,7 @@ export default function ProfessionalPortfolioLandingPage() {
     { title: "Coaching classroom routines through observable evidence", context: "Sixth-grade mathematics · November 2021", text: "Partnered with a teacher to establish a focused question about how teacher actions affected student engagement. We reviewed routines, practiced an explain–rehearse–reinforce approach, and arranged reciprocal modeling and observation. During one observation of 13 students, complete adherence to the entry routine rose from 2 of 13 on the first attempt to 11 of 13 on the second. Attention cues produced variable responses (4, 1 and 6 of 13), providing a specific focus for reflection and further practice.", transfer: "Performance observation, behavioral measurement, modeling, actionable feedback and iterative improvement. Counts reflect one observation, not sustained outcomes.", credit: "Source: November 2021 coaching planning notes and classroom management data display." },
     { title: "Instructional coaching in practice", context: "Recorded coaching training conversation · circa March 2020", text: "During my instructional coaching training, I recorded a practice conversation with a fellow educator. My coaching approach distinguishes factual clarification from probing questions that invite reflection, consider evidence and support educator ownership of next steps.", transfer: "Active listening, reflective questioning, non-directive facilitation and professional growth.", credit: "Questioning framework: Pocket Guide to Probing Questions, Gene Thompson-Grove (adapted from Thompson-Grove and Edorah Frazer), Center for Leadership and Educational Equity." },
     { title: "Technology adoption: listen before prescribing", context: "Instructional coaching · Sixth-grade mathematics", text: "A usage report identified a class with low i-Ready adoption. Listening to the teacher revealed that he needed help assigning targeted lessons. I modeled the process and supported implementation. The reported class usage measure rose from 0% to 87%. The class recorded a 65% math passing rate in 2023.", transfer: "Needs assessment, product training, user enablement and progress monitoring." },
-    { title: "From Data to Action", context: "Professional development design · 75-minute workshop plan", text: "Designed a practical workshop using a classroom case study and a five-decision planner. Participants analyze multiple evidence sources, choose differentiated pathways, maintain a common performance target, and identify the next evidence to review.", transfer: "Facilitation, performance analysis, practical job aids and continuous improvement." },
+    { title: "From Data to Action", context: "Professional development design · 75-minute workshop plan", text: "What does an unfinished assignment tell us about a reader? I used ChatGPT to question my assumptions, then paired assessment scores with classroom observations to design a planning activity for teachers.", transfer: "Facilitation, evidence-based decisions and responsible AI use.", resource: "/From_Data_to_Action_AI.pdf" },
     { title: "Questions that build ownership", context: "Instructional coaching · Social studies", text: "Designed an observation instrument to distinguish open and closed questions and capture student responses. Reflective questioning helped the teacher identify a new issue: which students received which types of questions.", transfer: "Consultative coaching, evidence collection, equitable participation and collaborative problem-solving." },
     { title: "Designing a complete learning experience", context: "Blue Ridge Community College · ENG 111 interview demonstration", text: "Designed an asynchronous Canvas module with measurable learning outcomes, a captioned mini-lesson, practice, discussion, assessment, peer feedback and revision. The demonstration supported my successful instructional designer candidacy.", transfer: "Backward design, accessible digital learning, assessment and feedback." },
   ];
@@ -275,7 +275,7 @@ export default function ProfessionalPortfolioLandingPage() {
               </h1>
 
               <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-100 md:text-xl">
-                I help people learn, teams improve, and organizations solve problems. With more than 17 years across K–12 and higher education, I bring practical experience in instructional coaching, learning design, data analysis, onboarding, and technology adoption. My foundation is education; my skills apply wherever people need clear expectations, meaningful feedback, and support to succeed.
+                I design online courses at Blue Ridge Community College, teach English at A-B Tech, and help educators turn student work into decisions about what to teach next. Now in my 18th year in education, I bring that same approach to team training and onboarding.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-3 text-sm text-slate-100">
@@ -327,9 +327,10 @@ export default function ProfessionalPortfolioLandingPage() {
               <div className="rounded-3xl border border-white/15 bg-white/10 p-6 shadow-2xl backdrop-blur">
                 <h2 className="text-lg font-medium">Quick Snapshot</h2>
                 <div className="mt-4 space-y-3 text-sm text-slate-100">
-                  <p><span className="font-semibold text-white">Experience:</span> 17+ Years in Education</p>
+                  <p><span className="font-semibold text-white">Experience:</span> 18th year in education</p>
                   <p><span className="font-semibold text-white">Specialization:</span> Learning design, coaching and data-informed improvement</p>
                   <p><span className="font-semibold text-white">Preparation:</span> M.Ed. in Learning, Teaching and Curriculum – English Education</p>
+                  <p><span className="font-semibold text-white">Literacy:</span> Reading and Literacy Coach endorsements, plus Florida microcredential coursework in the Science of Reading</p>
                 </div>
               </div>
             </div>
@@ -457,6 +458,7 @@ export default function ProfessionalPortfolioLandingPage() {
                 <p className="text-sm font-semibold text-emerald-700">{sample.context}</p>
                 <h3 className="mt-3 text-xl font-semibold">{sample.title}</h3>
                 <p className="mt-4 text-base leading-7 text-slate-700">{sample.text}</p>
+                {sample.resource && <a className="mt-4 inline-block font-semibold text-emerald-800 underline" href={sample.resource}>Read the AI-assisted design case study (PDF)</a>}
                 <div className="mt-5 border-t border-slate-200 pt-4">
                   <p className="text-sm font-semibold text-slate-900">Transferable capabilities</p>
                   <p className="mt-1 text-sm leading-6 text-slate-700">{sample.transfer}</p>
