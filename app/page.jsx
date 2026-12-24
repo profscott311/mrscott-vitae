@@ -1,7 +1,7 @@
 export default function ProfessionalPortfolioLandingPage() {
   const highlights = [
-    "Professional Learning & Development",
-    "Data Analysis & Performance Improvement",
+    "Canvas & Faculty Development",
+    "Digital Accessibility",
     "Coaching, Mentoring & Onboarding",
     "Curriculum Design & Technology Adoption",
   ];
@@ -78,14 +78,14 @@ export default function ProfessionalPortfolioLandingPage() {
       org: "Blue Ridge Community College",
       location: "Flat Rock, NC",
       dates: "Dec 2026 – Present",
-      bullets: ["Support faculty with Canvas and online course design as part of the Teaching and Learning team.", "Review course navigation, activities, and assessments from the student’s perspective."],
+      bullets: ["Support faculty with Canvas and online course design as part of the Teaching and Learning team.", "Review faculty and student resources for navigation, clarity and accessibility. Document what could confuse a first-time user and recommend specific changes.", "Developing skills in interpreting YuJa Panorama reports and planning accessibility fixes."],
     },
     {
       role: "Adjunct English Instructor",
       org: "Asheville-Buncombe Technical Community College",
       location: "Asheville, NC",
-      dates: "Oct 2026 – Present",
-      bullets: ["Taught ENG 111 alongside ENG 045 in fall 2026, using student drafts to target writing instruction.", "Preparing online and face-to-face English instruction for spring 2027."],
+      dates: "Spring 2027 · Upcoming",
+      bullets: ["Preparing online and seated sections of ENG 111 (Writing and Inquiry) in Moodle.", "Planning in-person ENG 045 (English Skills Support) workshops so students can practice grammar and revise their ENG 111 drafts with guidance."],
     },
     {
       role: "Developmental Reading and Writing Instructor",
@@ -118,7 +118,7 @@ export default function ProfessionalPortfolioLandingPage() {
       location: "Orlando, FL",
       dates: "Aug 2015 – May 2025",
       bullets: [
-        "Supported student growth through standards-aligned literacy instruction, responsive academic support, and student-centered classroom systems.",
+        "Taught English and reading, along with media production for the school news program at Pershing K–8.",
         "Achieved 78% ELA state assessment proficiency at Timber Springs Middle School in 2017–2018 and 80% seventh-grade ELA proficiency at Pershing School.",
         "Led instructional coaching cycles including co-planning, modeling, observation, feedback, and teacher reflection.",
         "Facilitated recurring PLC data reviews, combining formative, interim, state assessment and platform data into clear reports and practical action plans.",
@@ -134,7 +134,7 @@ export default function ProfessionalPortfolioLandingPage() {
       location: "Jefferson City, MO",
       dates: "Aug 2009 – May 2015",
       bullets: [
-        "Taught Language Arts, Reading, and Social Studies.",
+        "Taught language arts, reading and social studies, plus a ninth-grade summer health course for rising freshmen (2012–2015).",
         "Led literacy initiatives including reading diagnostics, assessment design, writing instruction, and curriculum planning.",
         "Recognized as a Teacher of the Year Finalist.",
       ],
@@ -182,10 +182,10 @@ export default function ProfessionalPortfolioLandingPage() {
   ];
 
   const impactStats = [
-    { stat: "18th", label: "Year in K–12 and higher education" },
+    { stat: "0% to 87%", label: "i-Ready usage in one classroom after a teacher and I introduced a new routine" },
     { stat: "D to B", label: "Westridge school accountability grade, 2020–2024 (team effort)" },
     { stat: "200/206", label: "Seniors graduated with graduation-coaching support at Oak Ridge" },
-    { stat: "12", label: "New teachers mentored in one year" },
+
   ];
 
   const classroomResults = [
@@ -204,19 +204,43 @@ export default function ProfessionalPortfolioLandingPage() {
     { title: "Designing a complete learning experience", context: "Blue Ridge Community College · ENG 111 interview demonstration", text: "Designed an asynchronous Canvas module with measurable learning outcomes, a captioned mini-lesson, practice, discussion, assessment, peer feedback and revision. The demonstration supported my successful instructional designer candidacy.", transfer: "Backward design, accessible digital learning, assessment and feedback." },
   ];
 
-  const certifications = [
-    "M.Ed. English Education, Literacy Emphasis",
-    "Reading Endorsement",
-    "Literacy Coach Endorsement",
-    "Language Arts 5–9",
-    "Social Studies 5–9",
-    "ESOL K–12",
-    "Instructional Coaching Certified – University of Florida",
-    "North Carolina: Reading K–12, Language Arts 6–9, Social Studies 6–9",
+  const credentials = [
+    "Florida • Language Arts 5–9, Social Studies 5–9, Health K–12, ESOL K–12, Reading and Literacy Coach endorsements",
+    "North Carolina • Reading K–12, Language Arts 6–9 and Social Studies 6–9",
+    "Missouri • Language Arts 5–9, Social Studies 5–9 and Health K–12",
+    "University of Florida • Instructional Coaching Certificate",
+  ];
+
+  const journey = [
+    ["18th", "Year in education", ["I started teaching in Missouri in 2009. My first questions about how students make sense of a text still shape how I design courses."]],
+    ["3", "States", ["Missouri • Middle school and summer school", "Florida • Classroom teaching, coaching and college instruction", "North Carolina • Teaching and instructional design"]],
+    ["206", "Seniors in my cohort", ["At Oak Ridge High School, I worked with counselors, teachers and families to help seniors meet graduation requirements. Of those 206 students, 200 graduated."]],
+    ["12", "Teachers mentored in one year", ["I helped new teachers plan lessons, work through classroom challenges and keep track of certification milestones."]],
+    ["3", "College appointments", ["Valencia College • Reading and writing", "Blue Ridge Community College • Instructional design", "A-B Tech • English, scheduled for spring 2027"]],
+    ["2017", "First year with Canvas", ["I started by helping teachers move from Edmodo to Canvas. Since then I’ve used it to teach college writing and support faculty."]],
+    ["13", "Credentials earned", ["Twelve state subject areas and endorsements across three states, plus an instructional coaching certificate.", ...credentials]],
+    ["12", "Courses taught", [
+      "English language arts • Grades 6, 7, 8, 9 and 10",
+      "World history • Grade 6",
+      "Social studies • Grade 7",
+      "American history • Grade 8",
+      "Intensive reading • Middle school",
+      "Health • Grade 9 summer course for rising freshmen, 2012–2015",
+      "Media production • School news at Pershing K–8",
+      "Developmental reading and writing • Valencia College",
+    ]],
+  ];
+
+  const canvas = [
+    ["Helping teachers switch platforms", "At Hunter’s Creek, I helped teachers move from Edmodo to Canvas. As a school-based Canvas trainer at Timber Springs, I worked with colleagues on organizing lessons so students could find their next assignment."],
+    ["Seeing the course from home", "At Westridge, I helped teachers integrate external learning tools through LTI and walked students through Canvas remotely. At Oak Ridge, I checked course pages for ACT and SAT resources seniors could use at home."],
+    ["Teaching college writers", "At Valencia, I connected readings, drafts and feedback in Canvas. I wanted students to know where to start and how to use feedback when they returned to revise."],
+    ["Supporting faculty at Blue Ridge", "I review courses and faculty resources from a first-time user’s perspective. When two tools have similar names, for example, I recommend annotated screenshots so instructors can see which one to use and why."],
   ];
 
   const quickLinks = [
-    { label: "What I Do", href: "#what-i-do" },
+    { label: "Canvas", href: "#canvas" },
+    { label: "Journey", href: "#journey" },
     { label: "Work Samples", href: "#work-samples" },
     { label: "Impact", href: "#results" },
     { label: "Endorsements", href: "#endorsements" },
@@ -226,14 +250,15 @@ export default function ProfessionalPortfolioLandingPage() {
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900">
-      <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/85 backdrop-blur">
+      <a className="sr-only focus:not-sr-only focus:fixed focus:z-[60] focus:bg-white focus:p-4" href="#content">Skip to content</a>
+      <header className="xl:sticky top-0 z-50 border-b border-slate-200/80 bg-white/85 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-4 lg:px-10">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-sky-700">Stephen Scott</p>
             <p className="text-sm text-slate-600">Professional Portfolio</p>
           </div>
 
-          <nav className="hidden flex-wrap items-center gap-5 text-sm text-slate-600 lg:flex">
+          <nav className="hidden flex-wrap items-center gap-3 text-sm text-slate-600 xl:flex">
             {quickLinks.map((link) => (
               <a key={link.href} href={link.href} className="transition hover:text-slate-900">
                 {link.label}
@@ -258,7 +283,11 @@ export default function ProfessionalPortfolioLandingPage() {
             </a>
           </div>
         </div>
+        <nav aria-label="Portfolio sections" className="flex flex-wrap justify-center gap-x-4 px-3 pb-2 text-sm text-sky-800 xl:hidden">
+          {quickLinks.map(link => <a className="py-1" key={link.href} href={link.href}>{link.label}</a>)}
+        </nav>
       </header>
+      <main id="content">
 
       <section className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-sky-900 to-emerald-800 text-white">
         <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top_left,_white,_transparent_35%),radial-gradient(circle_at_bottom_right,_#93c5fd,_transparent_30%)]" />
@@ -267,7 +296,7 @@ export default function ProfessionalPortfolioLandingPage() {
           <div className="grid gap-10 lg:grid-cols-[1.2fr_.8fr] lg:items-center">
             <div>
               <p className="mb-4 inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-1 text-sm tracking-wide text-sky-100 backdrop-blur">
-                Educator | Instructional Designer | Learning & Development
+                Instructional Designer · College English Instructor · Literacy Educator
               </p>
 
               <h1 className="max-w-4xl text-4xl font-semibold leading-tight md:text-6xl">
@@ -275,8 +304,7 @@ export default function ProfessionalPortfolioLandingPage() {
               </h1>
 
               <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-100 md:text-xl">
-                I design online courses at Blue Ridge Community College, teach English at A-B Tech, and help educators turn student work into decisions about what to teach next. Now in my 18th year in education, I bring that same approach to team training and onboarding.
-              </p>
+                I help faculty build Canvas courses students can navigate with confidence. At Blue Ridge Community College, I bring my experience teaching reading and writing to course design, accessibility reviews and faculty training.</p>
 
               <div className="mt-8 flex flex-wrap gap-3 text-sm text-slate-100">
                 {highlights.map((item) => (
@@ -338,6 +366,27 @@ export default function ProfessionalPortfolioLandingPage() {
         </div>
       </section>
 
+      <section id="canvas" aria-labelledby="canvas-heading" className="bg-white">
+        <div className="mx-auto max-w-6xl px-6 py-16 lg:px-10">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-sky-800">Faculty development & technology</p>
+          <h2 id="canvas-heading" className="mt-3 text-3xl font-semibold">Working with Canvas since 2017</h2>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            {canvas.map(([title, body]) => (
+              <article key={title} className="border-l-2 border-sky-600 pl-5">
+                <h3 className="text-lg font-semibold">{title}</h3>
+                <p className="mt-2 leading-7 text-slate-700">{body}</p>
+              </article>
+            ))}
+          </div>
+          <div className="mt-9 grid gap-6 rounded-3xl bg-sky-50 p-6 md:grid-cols-2">
+            <div><h3 className="font-semibold text-sky-900">Assessment design</h3>
+              <p className="mt-2 leading-7">For Orange County Public Schools, I helped develop and review questions aligned with Florida’s B.E.S.T. Standards. I built technology-enhanced items in Canvas, Performance Matters and Unify, checking whether the answer choices measured the intended reading skill.</p></div>
+            <div><h3 className="font-semibold text-sky-900">Tools I use</h3>
+              <p className="mt-2 leading-7">I build courses in Canvas and prepare materials in Moodle. I use i-Ready, Lexia and Read 180 data to plan literacy support. I’m learning to use YuJa Panorama to find accessibility barriers and check whether a fix worked.</p></div>
+          </div>
+        </div>
+      </section>
+
       <section id="what-i-do" className="mx-auto max-w-6xl px-6 py-16 lg:px-10">
         <div className="grid gap-8 lg:grid-cols-2">
           <div className="rounded-3xl bg-white p-8 shadow-sm ring-1 ring-slate-200">
@@ -391,7 +440,7 @@ export default function ProfessionalPortfolioLandingPage() {
             <h2 className="mt-2 text-3xl font-semibold">People Development and Measurable Results</h2>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-6 md:grid-cols-3">
             {impactStats.map((item) => (
               <div key={item.label} className="rounded-3xl bg-slate-50 p-7 text-center shadow-sm ring-1 ring-slate-200">
                 <p className="text-4xl font-semibold text-slate-900">{item.stat}</p>
@@ -583,27 +632,6 @@ export default function ProfessionalPortfolioLandingPage() {
         </div>
       </section>
 
-      <section id="endorsements" className="bg-slate-50 py-16">
-        <div className="mx-auto max-w-6xl px-6 lg:px-10">
-          <div className="mb-10 text-center">
-            <p className="text-sm font-medium uppercase tracking-[0.2em] text-emerald-700">Professional Endorsements</p>
-            <h2 className="mt-2 text-3xl font-semibold">Colleagues on Teaching, Curriculum, and Leadership</h2>
-          </div>
-
-          <div className="grid gap-6 lg:grid-cols-3">
-            {endorsements.map((item) => (
-              <div key={item.name} className="rounded-3xl bg-white p-7 shadow-sm ring-1 ring-slate-200">
-                <p className="text-base leading-8 text-slate-800">"{item.quote}"</p>
-                <div className="mt-6 border-t border-slate-200 pt-4">
-                  <h3 className="text-base font-semibold text-slate-900">{item.name}</h3>
-                  <p className="mt-1 text-sm leading-6 text-slate-600">{item.title}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section id="experience" className="bg-slate-50 py-16">
         <div className="mx-auto max-w-6xl px-6 lg:px-10">
           <div className="mb-10 text-center">
@@ -636,6 +664,50 @@ export default function ProfessionalPortfolioLandingPage() {
         </div>
       </section>
 
+      <section id="journey" aria-labelledby="journey-title" className="bg-sky-950 text-white">
+        <div className="mx-auto max-w-6xl px-4 py-16 text-center lg:px-10">
+          <h2 id="journey-title" className="text-3xl font-semibold">The Journey So Far</h2>
+          <p className="mt-3 text-sky-100">Choose a number to read the story behind it.</p>
+          <div className="mt-8 grid grid-cols-2 items-start gap-3 lg:grid-cols-4 lg:gap-5">
+            {journey.map(([value, label, notes]) => (
+              <details key={label} className="group rounded-2xl bg-white/10 ring-1 ring-white/20 open:bg-white open:text-slate-900">
+                <summary className="flex min-h-44 cursor-pointer list-none flex-col items-center justify-center rounded-2xl px-2 py-5 hover:bg-white/10">
+                  <span className="text-4xl font-semibold tracking-tight text-emerald-200 group-open:text-emerald-800">{value}</span>
+                  <span className="mt-2 flex min-h-10 items-center text-sm font-medium">{label}</span>
+                  <span aria-hidden="true" className="mt-2 text-xl leading-none group-open:rotate-45">+</span>
+                </summary>
+                <ul className="space-y-3 px-3 pb-5 text-left text-sm leading-6 text-slate-700 sm:px-5">
+                  {notes.map(note => <li key={note}>{note}</li>)}
+                </ul>
+              </details>
+            ))}
+          </div>
+          <p className="mx-auto mt-10 max-w-2xl text-xl leading-8">Somewhere along the way, I went from teaching students how to write to helping educators rethink how they teach. Today, I get to do both.</p>
+          <p className="mt-3 italic text-emerald-200">And I’m still learning, too.</p>
+        </div>
+      </section>
+
+      <section id="endorsements" className="bg-slate-50 py-16">
+        <div className="mx-auto max-w-6xl px-6 lg:px-10">
+          <div className="mb-10 text-center">
+            <p className="text-sm font-medium uppercase tracking-[0.2em] text-emerald-700">Professional Endorsements</p>
+            <h2 className="mt-2 text-3xl font-semibold">Colleagues on Teaching, Curriculum, and Leadership</h2>
+          </div>
+
+          <div className="grid gap-6 lg:grid-cols-3">
+            {endorsements.map((item) => (
+              <div key={item.name} className="rounded-3xl bg-white p-7 shadow-sm ring-1 ring-slate-200">
+                <p className="text-base leading-8 text-slate-800">"{item.quote}"</p>
+                <div className="mt-6 border-t border-slate-200 pt-4">
+                  <h3 className="text-base font-semibold text-slate-900">{item.name}</h3>
+                  <p className="mt-1 text-sm leading-6 text-slate-600">{item.title}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section id="education" className="mx-auto max-w-6xl px-6 py-16 lg:px-10">
         <div className="grid gap-8 lg:grid-cols-[1fr_.9fr]">
           <div className="rounded-3xl bg-emerald-50 p-8 ring-1 ring-emerald-100">
@@ -657,10 +729,10 @@ export default function ProfessionalPortfolioLandingPage() {
 
           <div className="rounded-3xl bg-white p-8 shadow-sm ring-1 ring-slate-200">
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-sky-700">Credentials</p>
-            <h2 className="mt-2 text-3xl font-semibold">Licensure & Endorsements</h2>
+            <h2 className="mt-2 text-3xl font-semibold">Teaching Credentials & Coaching</h2>
 
             <div className="mt-6 flex flex-wrap gap-3">
-              {certifications.map((cert) => (
+              {credentials.map((cert) => (
                 <span key={cert} className="rounded-full bg-slate-100 px-4 py-2 text-sm text-slate-700">
                   {cert}
                 </span>
@@ -677,7 +749,7 @@ export default function ProfessionalPortfolioLandingPage() {
               <p className="text-sm font-medium uppercase tracking-[0.2em] text-sky-300">Professional Materials</p>
               <h2 className="mt-2 text-3xl font-semibold">Developing people, improving performance, and designing learning</h2>
               <p className="mt-4 max-w-3xl text-base leading-8 text-slate-300">
-                Explore my experience in learning design, data-informed improvement, coaching, professional development and technology adoption. I welcome opportunities in higher education and beyond.
+                Outside of work, I’m usually running, playing disc golf or spending time with my family. If you’re working on a course, a faculty workshop or a literacy project, I’d love to hear about it.
               </p>
             </div>
 
@@ -700,6 +772,8 @@ export default function ProfessionalPortfolioLandingPage() {
           </div>
         </div>
       </section>
+      </main>
     </div>
   );
 }
+

@@ -1,3 +1,10 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+html { scroll-padding-top: 6rem; }
+summary::-webkit-details-marker { display: none; }
+:focus-visible { outline: 3px solid #0369a1; outline-offset: 3px; box-shadow: 0 0 0 3px white; }
+@media (max-width: 1279px) { html { scroll-padding-top: 1rem; } }
+@media (max-width: 420px) { header > div { flex-wrap: wrap; } }
