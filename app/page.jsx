@@ -1,12 +1,14 @@
 export default function ProfessionalPortfolioLandingPage() {
   const highlights = [
-    "Professional Learning & Development",
-    "Data Analysis & Performance Improvement",
-    "Coaching, Mentoring & Onboarding",
-    "Curriculum Design & Technology Adoption",
+    "Instructional Design & Digital Accessibility",
+    "ELA Curriculum & Assessment Development",
+    "College Composition & Literacy",
+    "Faculty Development & Coaching",
   ];
 
   const whatIDo = [
+    { title: "Instructional design & online course quality", text: "Evaluate Canvas courses and faculty resources for alignment, usability, digital accessibility and meaningful instructor–student interaction. Translate findings into practical recommendations." },
+    { title: "ELA assessment development & editorial review", text: "Develop and review passages, standards-aligned items, answer keys and distractor rationales. Collaborate on assessment blueprints and evaluate cognitive demand, accuracy and clarity." },
     { title: "Data-informed improvement", text: "Organize assessment and usage data, develop clear tables and charts, identify barriers, and turn findings into practical action plans." },
     { title: "Onboarding & professional development", text: "Identify learning needs, design practical workshops and support new team members through structured check-ins, milestone tracking and actionable feedback. Evaluate how learning transfers into practice." },
     { title: "Technology adoption & user support", text: "Help users build confidence with new systems through demonstrations, practical resources, and ongoing support. Experience includes Performance Matters, Canvas, i-Ready, Lexia, and Read 180." },
@@ -78,14 +80,14 @@ export default function ProfessionalPortfolioLandingPage() {
       org: "Blue Ridge Community College",
       location: "Flat Rock, NC",
       dates: "Dec 2026 – Present",
-      bullets: ["Support faculty with Canvas and online course design as part of the Teaching and Learning team.", "Review course navigation, activities, and assessments from the student’s perspective."],
+      bullets: ["Evaluate online courses in Canvas using YuJa Panorama and the college's Regular and Substantive Interaction (RSI) review framework.", "Analyze course organization, accessibility, assessments and instructor feedback; develop constructive recommendations for faculty.", "Completed a Faculty Resource Guide evaluation with an executive summary and detailed, actionable recommendations."],
     },
     {
       role: "Adjunct English Instructor",
       org: "Asheville-Buncombe Technical Community College",
       location: "Asheville, NC",
-      dates: "Oct 2026 – Present",
-      bullets: ["Taught ENG 111 alongside ENG 045 in fall 2026, using student drafts to target writing instruction.", "Preparing online and face-to-face English instruction for spring 2027."],
+      dates: "Spring 2027 · upcoming appointment",
+      bullets: ["Contracted to teach two ENG 111 Writing and Inquiry sections and one linked ENG 045 academic support section.", "Preparing online and face-to-face instruction for the spring semester."],
     },
     {
       role: "Developmental Reading and Writing Instructor",
@@ -123,6 +125,8 @@ export default function ProfessionalPortfolioLandingPage() {
         "Led instructional coaching cycles including co-planning, modeling, observation, feedback, and teacher reflection.",
         "Facilitated recurring PLC data reviews, combining formative, interim, state assessment and platform data into clear reports and practical action plans.",
         "Mentored up to 12 new teachers in one year, tracking certification checkpoints and communicating progress to school, district and state-level contacts.",
+        "Contributed to the development and review of hundreds of districtwide ELA assessment items between 2020 and 2023 (estimated), including reading passages, technology-enhanced items and distractor rationales.",
+        "Vetted curriculum and standards-based unit assessments aligned to Florida’s B.E.S.T. benchmarks; facilitated collaborative assessment blueprint planning.",
         "Trained educators to create and modify assessments in Performance Matters and supported adoption of educational technology.",
         "Supported Westridge Middle School's improvement from a D to a B (2020–2024); helped 200 of 206 seniors graduate as graduation coach at Oak Ridge High School.",
         "Contributed to schoolwide literacy improvement through leadership teams, curriculum work, digital content creation, mentoring, and multilingual learner support.",
@@ -183,6 +187,9 @@ export default function ProfessionalPortfolioLandingPage() {
 
   const impactStats = [
     { stat: "18th", label: "Year in K–12 and higher education" },
+    { stat: "Hundreds", label: "Districtwide ELA items contributed to or reviewed, 2020–2023 (estimate)" },
+    { stat: "30", label: "Online courses assigned for quality review (ongoing)" },
+    { stat: "2017", label: "Year I began using and supporting Canvas LMS" },
     { stat: "D to B", label: "Westridge school accountability grade, 2020–2024 (team effort)" },
     { stat: "200/206", label: "Seniors graduated with graduation-coaching support at Oak Ridge" },
     { stat: "12", label: "New teachers mentored in one year" },
@@ -216,12 +223,12 @@ export default function ProfessionalPortfolioLandingPage() {
   ];
 
   const quickLinks = [
-    { label: "What I Do", href: "#what-i-do" },
-    { label: "Work Samples", href: "#work-samples" },
-    { label: "Impact", href: "#results" },
-    { label: "Endorsements", href: "#endorsements" },
+    { label: "Instructional Design", href: "#instructional-design" },
+    { label: "Assessment", href: "#assessment" },
+    { label: "Literacy & Teaching", href: "#reading-lesson" },
+    { label: "Coaching", href: "#coaching" },
     { label: "Experience", href: "#experience" },
-    { label: "Education", href: "#education" },
+    { label: "Scholarship", href: "#scholarship" },
   ];
 
   return (
@@ -233,7 +240,7 @@ export default function ProfessionalPortfolioLandingPage() {
             <p className="text-sm text-slate-600">Professional Portfolio</p>
           </div>
 
-          <nav className="hidden flex-wrap items-center gap-5 text-sm text-slate-600 lg:flex">
+          <nav aria-label="Portfolio sections" className="hidden flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-600 lg:flex">
             {quickLinks.map((link) => (
               <a key={link.href} href={link.href} className="transition hover:text-slate-900">
                 {link.label}
@@ -258,6 +265,9 @@ export default function ProfessionalPortfolioLandingPage() {
             </a>
           </div>
         </div>
+        <nav aria-label="Portfolio sections on mobile" className="flex gap-4 overflow-x-auto border-t border-slate-200 px-6 py-3 text-sm text-slate-700 lg:hidden">
+          {quickLinks.map((link) => <a key={link.href} href={link.href} className="shrink-0 font-medium hover:text-sky-700">{link.label}</a>)}
+        </nav>
       </header>
 
       <section className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-sky-900 to-emerald-800 text-white">
@@ -266,16 +276,16 @@ export default function ProfessionalPortfolioLandingPage() {
         <div className="relative mx-auto max-w-6xl px-6 py-20 lg:px-10 lg:py-28">
           <div className="grid gap-10 lg:grid-cols-[1.2fr_.8fr] lg:items-center">
             <div>
-              <p className="mb-4 inline-flex rounded-full border border-white/20 bg-white/10 px-4 py-1 text-sm tracking-wide text-sky-100 backdrop-blur">
-                Educator | Instructional Designer | Learning & Development
+              <p className="mb-4 max-w-2xl text-base font-medium leading-7 text-sky-100">
+                Instructional Designer | ELA & Literacy Specialist | Curriculum & Assessment Developer
               </p>
 
               <h1 className="max-w-4xl text-4xl font-semibold leading-tight md:text-6xl">
-                Stephen Scott
+                Stephen Scott, M.Ed.
               </h1>
 
               <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-100 md:text-xl">
-                I design online courses at Blue Ridge Community College, teach English at A-B Tech, and help educators turn student work into decisions about what to teach next. Now in my 18th year in education, I bring that same approach to team training and onboarding.
+                I design, evaluate, and improve learning experiences. Now in my 18th year in education, I bring together instructional design, districtwide ELA assessment development, literacy instruction, and faculty coaching across K–12 and higher education. My work connects clear learning goals, accessible content, meaningful assessment, and evidence-based feedback.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-3 text-sm text-slate-100">
@@ -302,10 +312,10 @@ export default function ProfessionalPortfolioLandingPage() {
                   Contact Stephen
                 </a>
                 <a
-                  href="#work-samples"
+                  href="#instructional-design"
                   className="inline-flex items-center rounded-2xl border border-white/20 bg-transparent px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
                 >
-                  Explore Work Samples
+                  Explore Featured Projects
                 </a>
                 <a href="#reading-lesson" className="inline-flex items-center rounded-2xl border border-white/20 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10">
                   View Reading Lesson
@@ -328,13 +338,78 @@ export default function ProfessionalPortfolioLandingPage() {
                 <h2 className="text-lg font-medium">Quick Snapshot</h2>
                 <div className="mt-4 space-y-3 text-sm text-slate-100">
                   <p><span className="font-semibold text-white">Experience:</span> 18th year in education</p>
-                  <p><span className="font-semibold text-white">Specialization:</span> Learning design, coaching and data-informed improvement</p>
+                  <p><span className="font-semibold text-white">Current role:</span> Part-time Instructional Designer, Blue Ridge Community College</p>
+                  <p><span className="font-semibold text-white">Upcoming:</span> Adjunct English Instructor, A-B Tech · Spring 2027</p>
+                  <p><span className="font-semibold text-white">Specialization:</span> Instructional design, ELA assessment, literacy and faculty development</p>
                   <p><span className="font-semibold text-white">Preparation:</span> M.Ed. in Learning, Teaching and Curriculum – English Education</p>
                   <p><span className="font-semibold text-white">Literacy:</span> Reading and Literacy Coach endorsements, plus Florida microcredential coursework in the Science of Reading</p>
                 </div>
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section id="instructional-design" className="scroll-mt-36 mx-auto max-w-6xl px-6 py-14 lg:px-10">
+        <div className="mb-8">
+          <h2 className="text-3xl font-semibold tracking-tight">Instructional Design &amp; Assessment</h2>
+          <p className="mt-3 max-w-3xl text-base leading-7 text-slate-700">Selected projects in online learning quality, faculty support, and districtwide ELA assessment development. These examples highlight my contributions, evaluation methods, and evidence-based recommendations.</p>
+        </div>
+        <div className="grid gap-6 lg:grid-cols-2">
+          <article id="assessment" className="scroll-mt-36 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:p-8 lg:col-span-2">
+            <p className="text-sm font-semibold text-emerald-800">Orange County Public Schools · 2020–2023</p>
+            <h3 className="mt-2 text-2xl font-semibold">Districtwide ELA Assessment Development &amp; Curriculum Vetting</h3>
+            <p className="mt-3 max-w-4xl leading-7 text-slate-700">As an instructional coach and district curriculum vetter, I contributed to the development and review of hundreds of ELA assessment items for districtwide use (estimated). The work supported implementation of Florida’s B.E.S.T. Standards and required attention to accuracy, alignment, accessibility, and the decisions students make as readers.</p>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="rounded-2xl bg-slate-50 p-5"><h4 className="font-semibold text-slate-900">Passages &amp; items</h4><p className="mt-2 text-base leading-7 text-slate-700">Developed and selected passages; considered vocabulary, text complexity, background knowledge, engagement, and grade-level appropriateness. Developed technology-enhanced questions including multipart, multi-select, matching, drag-and-drop, and evidence-based items.</p></div>
+              <div className="rounded-2xl bg-slate-50 p-5"><h4 className="font-semibold text-slate-900">Blueprints &amp; alignment</h4><p className="mt-2 text-base leading-7 text-slate-700">Collaborated with teachers to connect standards and learning targets to item types, distribution, cognitive complexity, and anticipated misconceptions.</p></div>
+              <div className="rounded-2xl bg-slate-50 p-5"><h4 className="font-semibold text-slate-900">Editorial review</h4><p className="mt-2 text-base leading-7 text-slate-700">Reviewed benchmark alignment, question clarity, answer keys and distractor rationales through independent review, discussion, and iterative revision.</p></div>
+            </div>
+            <div className="mt-6 border-t border-slate-200 pt-5">
+              <h4 className="font-semibold">Documented examples</h4>
+              <p className="mt-2 leading-7 text-slate-700">May 2022 review records preserve my comments on passage publication context, vocabulary complexity, anticipated reader engagement, interpretation of literary standards, misconceptions, and clarity of instructional guidance. Retained assessment drafts, a vetting checklist, and a collaborative blueprint template illustrate the team’s review process.</p>
+              <p className="mt-3 text-sm leading-6 text-slate-600">The item volume is a retrospective estimate of work developed and/or reviewed, not a verified item count. District-owned assessments, answer keys, private links, and identifiable information are not published.</p>
+            </div>
+          </article>
+          <article className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:p-8">
+            <p className="text-sm font-semibold text-emerald-800">Blue Ridge Community College · December 2026–present</p>
+            <h3 className="mt-2 text-2xl font-semibold">Online Course Quality, Accessibility &amp; RSI</h3>
+            <p className="mt-3 leading-7 text-slate-700">Conducting an ongoing review of 30 assigned online courses across multiple academic disciplines. My process combines Canvas evidence, YuJa Panorama accessibility reports, and an institutional Regular and Substantive Interaction (RSI) framework.</p>
+            <h4 className="mt-5 font-semibold">Evaluation methodology</h4>
+            <ul className="mt-2 list-disc space-y-2 pl-5 text-base leading-7 text-slate-700">
+              <li>Sample course organization, content, communication, assessments, rubrics, discussions, and SpeedGrader feedback across the semester.</li>
+              <li>Identify accessibility barriers involving document structure, alternative text, contrast, captions, and reading order; distinguish automated findings from concerns requiring manual verification.</li>
+              <li>Evaluate the quality of instructor interaction, separate verified observations from assumptions, and recommend practical faculty support.</li>
+            </ul>
+            <div className="mt-5 border-t border-slate-200 pt-4">
+              <p className="font-semibold">Project status: in progress</p>
+              <p className="mt-2 text-sm leading-6 text-slate-600">The assigned review total is not a completion count. Recommendations focus on sustainable improvements, not claims of accessibility certification or completed remediation. No identifiable course or faculty findings are published.</p>
+            </div>
+          </article>
+          <article className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:p-8">
+            <p className="text-sm font-semibold text-emerald-800">Blue Ridge Community College · December 2026</p>
+            <h3 className="mt-2 text-2xl font-semibold">Faculty Resource Guide Evaluation</h3>
+            <p className="mt-3 leading-7 text-slate-700">Evaluated a Canvas-based faculty guide from the perspective of a newly hired employee, with attention to onboarding, information architecture, instructional clarity, accessibility, and cognitive load.</p>
+            <h4 className="mt-5 font-semibold">Recommendation framework</h4>
+            <div className="mt-3 grid gap-3 sm:grid-cols-2">
+              {[
+                ["Provide", "Practical, accessible resources for faculty needs."],
+                ["Connect", "Make relationships between guidance, resources and practice clear."],
+                ["Reduce", "Limit unnecessary redundancy and cognitive load."],
+                ["Clarify", "Strengthen navigation, terminology and next steps."]
+              ].map(([label, description]) => (
+                <div key={label} className="rounded-2xl bg-emerald-50 p-4">
+                  <p className="font-semibold text-emerald-900">{label}</p>
+                  <p className="mt-1 text-base leading-6 text-slate-700">{description}</p>
+                </div>
+              ))}
+            </div>
+            <div className="mt-5 border-t border-slate-200 pt-4">
+              <h4 className="font-semibold">Deliverables</h4>
+              <p className="mt-2 leading-7 text-slate-700">Presented a one-page executive evaluation and detailed, actionable page-level recommendations to Teaching and Learning leadership.</p>
+              <p className="mt-2 text-sm leading-6 text-slate-600">Evaluation completed; implementation and resulting outcomes have not been measured.</p>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -421,7 +496,7 @@ export default function ProfessionalPortfolioLandingPage() {
             <h2 className="mt-2 text-3xl font-semibold">Evidence of Practice</h2>
             <p className="mx-auto mt-4 max-w-3xl text-base leading-8 text-slate-700">Examples of how I identify needs, develop people, design solutions and monitor progress. Each connects educational practice to broader learning and development needs.</p>
           </div>
-          <article id="reading-lesson" aria-labelledby="reading-lesson-title" className="mb-8 scroll-mt-20 rounded-3xl bg-slate-50 p-7 shadow-sm ring-1 ring-slate-200 md:p-9">
+          <article id="reading-lesson" aria-labelledby="reading-lesson-title" className="mb-8 scroll-mt-36 rounded-3xl bg-slate-50 p-7 shadow-sm ring-1 ring-slate-200 md:p-9">
             <p className="text-sm font-semibold text-emerald-700">Pinecrest Four Corners · Grade 6 Intensive Reading</p>
             <h3 id="reading-lesson-title" className="mt-2 text-2xl font-semibold"><em>Muffin</em>, Part II</h3>
             <p className="mt-3 max-w-3xl leading-7 text-slate-700">Students use what characters do and say to make predictions, explain how their choices move the plot forward, and trace a theme through specific details.</p>
@@ -452,7 +527,8 @@ export default function ProfessionalPortfolioLandingPage() {
             <p className="mt-5 leading-7 text-slate-700"><strong>Exit ticket</strong> Choose one character’s action. Explain how it changes what happens next and support your answer with a detail from the text. I would use the responses to regroup students for the next lesson.</p>
             <p className="mt-3 text-sm text-slate-600">Florida B.E.S.T. ELA.6.R.1.1, ELA.6.R.1.2, and ELA.K12.EE.1.1</p>
           </article>
-          <div className="grid gap-6 lg:grid-cols-2">
+          <div id="coaching" className="scroll-mt-36 grid gap-6 lg:grid-cols-2">
+            <h3 className="text-2xl font-semibold lg:col-span-2">Coaching, Professional Learning &amp; Course Design</h3>
             {workSamples.map((sample) => (
               <article key={sample.title} className="rounded-3xl bg-slate-50 p-7 shadow-sm ring-1 ring-slate-200">
                 <p className="text-sm font-semibold text-emerald-700">{sample.context}</p>
@@ -604,7 +680,7 @@ export default function ProfessionalPortfolioLandingPage() {
         </div>
       </section>
 
-      <section id="experience" className="bg-slate-50 py-16">
+      <section id="experience" className="scroll-mt-36 bg-slate-50 py-16">
         <div className="mx-auto max-w-6xl px-6 lg:px-10">
           <div className="mb-10 text-center">
             <p className="text-sm font-medium uppercase tracking-[0.2em] text-sky-700">Experience</p>
@@ -634,6 +710,16 @@ export default function ProfessionalPortfolioLandingPage() {
             ))}
           </div>
         </div>
+      </section>
+
+      <section id="scholarship" className="scroll-mt-36 mx-auto max-w-6xl px-6 pt-16 lg:px-10">
+        <article className="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm md:p-9">
+          <h2 className="text-3xl font-semibold">Scholarship &amp; Presentations</h2>
+          <p className="mt-5 text-sm font-semibold text-emerald-800">National Council of Teachers of English (NCTE) · 2013</p>
+          <h3 className="mt-2 text-xl font-semibold leading-8">Getting Used to a State of ‘Wobble’: Learning to ‘Use the Difficulty’ in Writing for Public Inquiry and Public Dialogue</h3>
+          <p className="mt-3 max-w-4xl leading-7 text-slate-700">Presented work grounded in middle-school language arts practice at Lewis and Clark Middle School, in collaboration with Dr. Jennifer Clifton. The presentation explored generative critical incidents, dialogical pedagogy, authentic writing, student voice, and community dialogue.</p>
+          <p className="mt-3 text-sm leading-6 text-slate-600">Conference presentation; not a journal publication.</p>
+        </article>
       </section>
 
       <section id="education" className="mx-auto max-w-6xl px-6 py-16 lg:px-10">
@@ -675,9 +761,9 @@ export default function ProfessionalPortfolioLandingPage() {
           <div className="grid gap-6 lg:grid-cols-[1.2fr_.8fr] lg:items-center">
             <div>
               <p className="text-sm font-medium uppercase tracking-[0.2em] text-sky-300">Professional Materials</p>
-              <h2 className="mt-2 text-3xl font-semibold">Developing people, improving performance, and designing learning</h2>
+              <h2 className="mt-2 text-3xl font-semibold">Designing learning, strengthening literacy, and improving assessment</h2>
               <p className="mt-4 max-w-3xl text-base leading-8 text-slate-300">
-                Explore my experience in learning design, data-informed improvement, coaching, professional development and technology adoption. I welcome opportunities in higher education and beyond.
+                Explore my experience in instructional design, ELA curriculum and assessment, college literacy instruction, faculty development, and technology adoption. I welcome opportunities in higher education, educational technology, assessment development, and professional learning.
               </p>
             </div>
 
@@ -703,3 +789,4 @@ export default function ProfessionalPortfolioLandingPage() {
     </div>
   );
 }
+
