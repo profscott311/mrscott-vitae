@@ -188,7 +188,6 @@ export default function ProfessionalPortfolioLandingPage() {
   const impactStats = [
     { stat: "18th", label: "Year in K–12 and higher education" },
     { stat: "Hundreds", label: "Districtwide ELA items contributed to or reviewed, 2020–2023 (estimate)" },
-    { stat: "30", label: "Online courses assigned for quality review (ongoing)" },
     { stat: "2017", label: "Year I began using and supporting Canvas LMS" },
     { stat: "D to B", label: "Westridge school accountability grade, 2020–2024 (team effort)" },
     { stat: "200/206", label: "Seniors graduated with graduation-coaching support at Oak Ridge" },
@@ -374,17 +373,7 @@ export default function ProfessionalPortfolioLandingPage() {
           <article id="course-evaluation" className="scroll-mt-36 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:p-8 lg:col-span-2">
             <p className="text-sm font-semibold text-emerald-800">Blue Ridge Community College · December 2026–present</p>
             <h3 className="mt-2 text-2xl font-semibold">Online Course Quality, Accessibility &amp; RSI</h3>
-            <p className="mt-3 max-w-4xl leading-7 text-slate-700">I evaluate online courses across academic disciplines using Canvas, YuJa Panorama, and the college’s Regular and Substantive Interaction (RSI) framework. My goal is to identify meaningful instructional practices, evaluate barriers to learning, and translate evidence into practical recommendations that support faculty and students.</p>
-            <div className="mt-6 rounded-2xl border border-emerald-200 bg-emerald-50 p-5 sm:flex sm:items-center sm:gap-8">
-              <div className="shrink-0">
-                <p className="text-3xl font-semibold tabular-nums text-emerald-950">10 of 30</p>
-                <p className="mt-1 text-sm font-medium text-emerald-900">Evaluations completed and submitted</p>
-              </div>
-              <div className="mt-4 min-w-0 flex-1 sm:mt-0">
-                <progress aria-label="Course evaluations completed and submitted at the December 2026 checkpoint" value={10} max={30} className="block h-3 w-full overflow-hidden rounded-full accent-emerald-700" />
-                <p className="mt-2 text-sm leading-6 text-slate-700">December 2026 checkpoint · Project ongoing</p>
-              </div>
-            </div>
+            <p className="mt-3 max-w-4xl leading-7 text-slate-700">In this ongoing project, I evaluate online courses across academic disciplines using Canvas, YuJa Panorama, and the college’s Regular and Substantive Interaction (RSI) framework. My goal is to identify meaningful instructional practices, evaluate barriers to learning, and translate evidence into practical recommendations that support faculty and students.</p>
             <h4 className="mt-7 text-lg font-semibold">Evidence-based evaluation methodology</h4>
             <p className="mt-2 max-w-4xl leading-7 text-slate-700">I refined a repeatable review process within the institutional evaluation framework, balancing depth, consistency, and the time available for each course.</p>
             <ol className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -508,7 +497,7 @@ export default function ProfessionalPortfolioLandingPage() {
             <h2 className="mt-2 text-3xl font-semibold">People Development and Measurable Results</h2>
           </div>
 
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {impactStats.map((item) => (
               <div key={item.label} className="rounded-3xl bg-slate-50 p-7 text-center shadow-sm ring-1 ring-slate-200">
                 <p className="text-4xl font-semibold text-slate-900">{item.stat}</p>
