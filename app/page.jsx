@@ -80,7 +80,7 @@ export default function ProfessionalPortfolioLandingPage() {
       org: "Blue Ridge Community College",
       location: "Flat Rock, NC",
       dates: "Dec 2026 – Present",
-      bullets: ["Evaluate online courses in Canvas using YuJa Panorama and the college's Regular and Substantive Interaction (RSI) review framework.", "Analyze course organization, accessibility, assessments and instructor feedback; develop constructive recommendations for faculty.", "Completed a Faculty Resource Guide evaluation with an executive summary and detailed, actionable recommendations."],
+      bullets: ["Evaluate online courses in Canvas using YuJa Panorama and the college's Regular and Substantive Interaction (RSI) review framework.", "Use strategic evidence sampling to evaluate instructional alignment, accessibility, assessment and instructor feedback; develop actionable recommendations for faculty.", "Collaborate on calibration of review criteria and contribute to evaluation-form revisions for accurate evidence-based reporting.", "Completed a Faculty Resource Guide evaluation with an executive summary and detailed, actionable recommendations."],
     },
     {
       role: "Adjunct English Instructor",
@@ -371,27 +371,69 @@ export default function ProfessionalPortfolioLandingPage() {
               <p className="mt-3 text-sm leading-6 text-slate-600">The item volume is a retrospective estimate of work developed and/or reviewed, not a verified item count. District-owned assessments, answer keys, private links, and identifiable information are not published.</p>
             </div>
           </article>
-          <article className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:p-8">
+          <article id="course-evaluation" className="scroll-mt-36 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:p-8 lg:col-span-2">
             <p className="text-sm font-semibold text-emerald-800">Blue Ridge Community College · December 2026–present</p>
             <h3 className="mt-2 text-2xl font-semibold">Online Course Quality, Accessibility &amp; RSI</h3>
-            <p className="mt-3 leading-7 text-slate-700">Conducting an ongoing review of 30 assigned online courses across multiple academic disciplines. My process combines Canvas evidence, YuJa Panorama accessibility reports, and an institutional Regular and Substantive Interaction (RSI) framework.</p>
-            <h4 className="mt-5 font-semibold">Evaluation methodology</h4>
-            <ul className="mt-2 list-disc space-y-2 pl-5 text-base leading-7 text-slate-700">
-              <li>Sample course organization, content, communication, assessments, rubrics, discussions, and SpeedGrader feedback across the semester.</li>
-              <li>Identify accessibility barriers involving document structure, alternative text, contrast, captions, and reading order; distinguish automated findings from concerns requiring manual verification.</li>
-              <li>Evaluate the quality of instructor interaction, separate verified observations from assumptions, and recommend practical faculty support.</li>
-            </ul>
-            <div className="mt-5 border-t border-slate-200 pt-4">
-              <p className="font-semibold">Project status: in progress</p>
-              <p className="mt-2 text-sm leading-6 text-slate-600">The assigned review total is not a completion count. Recommendations focus on sustainable improvements, not claims of accessibility certification or completed remediation. No identifiable course or faculty findings are published.</p>
+            <p className="mt-3 max-w-4xl leading-7 text-slate-700">I evaluate online courses across academic disciplines using Canvas, YuJa Panorama, and the college’s Regular and Substantive Interaction (RSI) framework. My goal is to identify meaningful instructional practices, evaluate barriers to learning, and translate evidence into practical recommendations that support faculty and students.</p>
+            <div className="mt-6 rounded-2xl border border-emerald-200 bg-emerald-50 p-5 sm:flex sm:items-center sm:gap-8">
+              <div className="shrink-0">
+                <p className="text-3xl font-semibold tabular-nums text-emerald-950">10 of 30</p>
+                <p className="mt-1 text-sm font-medium text-emerald-900">Evaluations completed and submitted</p>
+              </div>
+              <div className="mt-4 min-w-0 flex-1 sm:mt-0">
+                <progress aria-label="Course evaluations completed and submitted at the December 2026 checkpoint" value={10} max={30} className="block h-3 w-full overflow-hidden rounded-full accent-emerald-700" />
+                <p className="mt-2 text-sm leading-6 text-slate-700">December 2026 checkpoint · Project ongoing</p>
+              </div>
             </div>
+            <h4 className="mt-7 text-lg font-semibold">Evidence-based evaluation methodology</h4>
+            <p className="mt-2 max-w-4xl leading-7 text-slate-700">I refined a repeatable review process within the institutional evaluation framework, balancing depth, consistency, and the time available for each course.</p>
+            <ol className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                ["Verify the course", "Confirm active Canvas sections and terms; distinguish live instructional courses from development environments and account for cross-listed sections."],
+                ["Evaluate digital accessibility", "Use YuJa Panorama to examine documents, pages, presentations, and multimedia for barriers such as contrast, alternative text, heading structure, reading order, tables, descriptive links, and captions. Prioritize remediation by instructional importance, severity, and recurrence; automated scores alone do not establish compliance."],
+                ["Evaluate substantive interaction", "Examine direct instruction, assessment and feedback, responses to student questions, and facilitation of instructional discussions. Distinguish the presence of tools or activities from evidence of meaningful instructor interaction."],
+                ["Sample and validate evidence", "Sample announcements, modules, instructional resources, assignments, discussions, rubrics, and SpeedGrader feedback at the beginning, middle, and end of the course. Expand sampling when evidence is inconclusive; document limits on what can be verified."],
+                ["Analyze instructional design", "Evaluate alignment, backward design, scaffolding, cognitive load, authentic assessment, navigation, instructor presence, inclusive design, and opportunities for feedback and revision."],
+                ["Document and recommend", "Record evidence-based strengths and opportunities in standardized evaluation forms. Recommend targeted Teaching and Learning support and identify effective practices that could inform faculty development."],
+              ].map(([title, description], index) => (
+                <li key={title} className="rounded-2xl bg-slate-50 p-5">
+                  <h5 className="font-semibold text-slate-900"><span className="mr-2 text-emerald-800">{index + 1}.</span>{title}</h5>
+                  <p className="mt-2 leading-7 text-slate-700">{description}</p>
+                </li>
+              ))}
+            </ol>
+            <div className="mt-6 grid gap-5 lg:grid-cols-2">
+              <div className="rounded-2xl border border-slate-200 p-5">
+                <h4 className="font-semibold">Professional judgment in practice</h4>
+                <ul className="mt-3 list-disc space-y-2 pl-5 leading-7 text-slate-700">
+                  <li>A discussion forum does not, by itself, demonstrate instructor facilitation.</li>
+                  <li>A grade or rubric is not necessarily individualized, actionable feedback.</li>
+                  <li>An otherwise strong accessibility score can conceal significant barriers in individual resources.</li>
+                  <li>Third-party platforms may limit what can be verified; incomplete evidence is not proof of absent instruction.</li>
+                </ul>
+              </div>
+              <div className="rounded-2xl border border-slate-200 p-5">
+                <h4 className="font-semibold">Effective practices worth sharing</h4>
+                <ul className="mt-3 list-disc space-y-2 pl-5 leading-7 text-slate-700">
+                  <li>Personalized feedback that addresses misconceptions, directs learners to resources, and supports revision.</li>
+                  <li>Whole-class responses that synthesize discussion, model disciplinary thinking, and extend learning.</li>
+                  <li>Instructor-created multimedia and authentic assessments tied to real-world applications.</li>
+                  <li>Metacognitive scaffolds that help learners identify patterns and develop independent strategies.</li>
+                </ul>
+              </div>
+            </div>
+            <div className="mt-6 rounded-2xl bg-slate-900 p-6 text-white">
+              <h4 className="text-lg font-semibold">Improving the evaluation process</h4>
+              <p className="mt-2 leading-7 text-slate-100">I collaborated with my supervisor to calibrate evaluation criteria and improve reporting consistency. By raising questions about how to record findings when supporting evidence was unavailable, I contributed to revisions of the evaluation form that support more accurate, evidence-based reporting. I also refined a sampling approach that balances thoroughness with institutional time constraints.</p>
+            </div>
+            <p className="mt-5 text-sm leading-6 text-slate-600">Observations are preliminary and non-identifying. My responsibilities are evaluation, analysis, documentation, and remediation recommendations, not directly modifying faculty courses or certifying accessibility compliance. No identifiable course, instructor, or student data are published.</p>
           </article>
-          <article className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:p-8">
+          <article className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:p-8 lg:col-span-2">
             <p className="text-sm font-semibold text-emerald-800">Blue Ridge Community College · December 2026</p>
             <h3 className="mt-2 text-2xl font-semibold">Faculty Resource Guide Evaluation</h3>
             <p className="mt-3 leading-7 text-slate-700">Evaluated a Canvas-based faculty guide from the perspective of a newly hired employee, with attention to onboarding, information architecture, instructional clarity, accessibility, and cognitive load.</p>
             <h4 className="mt-5 font-semibold">Recommendation framework</h4>
-            <div className="mt-3 grid gap-3 sm:grid-cols-2">
+            <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {[
                 ["Provide", "Practical, accessible resources for faculty needs."],
                 ["Connect", "Make relationships between guidance, resources and practice clear."],
